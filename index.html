@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+     <header>
+        <nav class="navbar">
+            <h2 class="logo">ShopEase</h2>
+            <ul class="nav-links">
+                <li><a href="cart.html">Home</a></li>
+                <li><a href="cart.html">Products</a></li>
+                <li><a href="cart.html">About</a></li>
+                
+                <li>
+                    <a href="cart.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Cart<span id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+     </header>
+
+     <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to shopEase</h1>
+            <p>Best Deals on Electronics & Fashion</p>
+            <button>Shop Now</button>
+        </div>
+      </section>
+
+      <!-- search -->
+      <section class="search-box">
+        <input type="text" id="search" placeholder="Search Products...">
+      </section> 
+
+      <!-- Categories -->
+    <section class="categories">
+        <button class="filter-btn" data-category="All">All</button>
+        <button class="filter-btn" data-category="Electronics">Electronics</button>
+        <button class="filter-btn" data-category="Fashion">Fashion</button>
+        <button class="filter-btn" data-category="Shoes">Shoes</button>
+    </section>
+
+    <!-- products -->
+    <section class="products">
+        <h2>Featured Products</h2>
+        <div id="product-container" class="product-container">
+            <!-- Products will come from Javascript -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+     <footer>
+        <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+     </footer>
+
+     <script src="products.js"></script>
+     <script src="script.js"></script>
+
+    
+</body>
+</html>
+

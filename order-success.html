@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Successful</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">ShopEase</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="checkout">
+
+    <h1 style="color:green;">🎉 Order Placed Successfully!</h1>
+
+    <br>
+
+    <p><strong>Name:</strong> <span id="customer-name"></span></p>
+
+    <p><strong>Payment:</strong> <span id="payment-method"></span></p>
+
+    <p><strong>Order Date:</strong> <span id="order-date"></span></p>
+
+    <br>
+
+    <a href="index.html">
+        <button class="add-cart">Continue Shopping</button>
+    </a>
+
+</section>
+
+<script>
+
+const order = JSON.parse(localStorage.getItem("lastOrder"));
+
+if(order){
+
+    document.getElementById("customer-name").textContent = order.customerName;
+
+    document.getElementById("payment-method").textContent = order.paymentMethod;
+
+    document.getElementById("order-date").textContent = order.orderDate;
+
+}
+
+</script>
+
+</body>
+</html>

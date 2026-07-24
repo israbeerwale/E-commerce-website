@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">ShopEase</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="checkout">
+
+    <h2>Checkout</h2>
+
+    <form id="checkout-form">
+
+        <input type="text"
+        id="name"
+        placeholder="Full Name"
+        required>
+
+        <input type="email"
+        id="email"
+        placeholder="Email"
+        required>
+
+        <input type="text"
+        id="phone"
+        placeholder="Phone Number"
+        required>
+
+        <textarea
+        id="address"
+        placeholder="Delivery Address"
+        rows="5"
+        required></textarea>
+
+        <select id="payment">
+            <option value="">Select Payment Method</option>
+            <option>Cash on Delivery</option>
+            <option>UPI</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+        </select>
+
+        <button type="submit" class="add-cart">
+            Place Order
+        </button>
+
+    </form>
+
+</section>
+
+<script src="checkout.js"></script>
+
+</body>
+</html>
